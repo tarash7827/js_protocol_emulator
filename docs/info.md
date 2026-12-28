@@ -9,12 +9,20 @@ You can also include images in this folder and reference them in the markdown. E
 
 ## How it works
 
-Explain how your project works
+A reprogrammable protocol emulator: one chip that can speak UART, SPI, I2C, JTAG, SWD, PS/2 and
+CAN (and protocols it wasn't designed for) by loading a different program, and can interleave
+several protocols at once.
+
+The architecture is still being designed. Background research is in
+[docs/protocols](protocols/) and cycle-level protocol traces are in
+`docs/architecture`.
 
 ## How to test
 
-Explain how to use your project
+Not yet available: the design is in progress. The planned testbench and test cases are described
+in `docs/verification/test-plan.md`.
 
 ## External hardware
 
-List external hardware used in your project (e.g. PMOD, LED display, etc), if any
+To be decided. 5 V buses such as PS/2 will need external level shifters, because the chip's
+pads are 3.3 V.
