@@ -97,12 +97,14 @@ They run in seconds, so they run on every commit.
 
 ```
 test/
-  Makefile                 # existing; gains one target per unit-test block
-  test.py                  # existing smoke test → becomes the reset/idle-levels test
-  unit/                    # one file per hardware block
-  e2e/                     # end-to-end tests, one file per protocol + interleaving
-  models/                  # device models, board model
-  monitors/                # per-protocol monitors and timing checkers
+  Makefile                 # lists the test modules
+  test.py                  # existing smoke test
+  e2e/                     # end-to-end testbench and the five first test cases (see e2e/README.md)
+    nets.py                # board model
+    models/                # device models
+    monitors.py            # protocol monitors and timing checkers
+    reference.py           # pin-level stand-in for the chip, used until the design exists
+  unit/                    # (later) one file per hardware block
 ```
 
 ---
